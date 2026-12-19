@@ -1,0 +1,6 @@
+{
+  "name": "Uchqun",
+  "description": "Fast, liquid-glass Telegram messenger client with ghost mode, deleted message journal, built-in photo editor, voice transcription, music player, stories, and hidden vault.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Uchqun</string>
+    <string name="notification_channel_messages">Messages</string>
+    <string name="notification_channel_desc">Incoming messages and alerts</string>
+</resources>
